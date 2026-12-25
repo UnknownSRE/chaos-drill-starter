@@ -6,7 +6,7 @@ Free download: https://yumeng7.gumroad.com/l/enxczr
 
 ## Quickstart
 
-1. Read `00-START-HERE.md` and the command excerpt. Make a private working copy outside this repository. You supply the staging service, test database, gateway and synthetic traffic.
+1. Read `kit/00-START-HERE.md` and the command excerpt. Make a private working copy outside this repository. You supply the staging service, test database, gateway and synthetic traffic.
 2. Fill in the plan and assign the roles. Agree on the stop lines, get approval in the review record and rehearse Runbook T4 before starting T3.
 3. Check prerequisites and record the baseline. Run only the approved steps. Log commands and independent observations. Reconcile the original keys before writing the summary.
 
